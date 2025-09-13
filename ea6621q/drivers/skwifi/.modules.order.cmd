@@ -1,0 +1,1 @@
+cmd_/home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/drivers/skwifi/modules.order := {   echo /home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/drivers/skwifi/skw.ko; :; } > /home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/drivers/skwifi/modules.order

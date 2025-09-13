@@ -1,0 +1,1 @@
+cmd_/home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/drivers/skwifi/skw.o := ld.lld  -EL  -maarch64elf -z norelro -z noexecstack    -r -o /home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/drivers/skwifi/skw.o @/home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/drivers/skwifi/skw.mod 

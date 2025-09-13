@@ -1,0 +1,1 @@
+cmd_/home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/modules.order := {   cat /home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/drivers/modules.order; :; } > /home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/modules.order

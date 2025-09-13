@@ -1,0 +1,1 @@
+cmd_/home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/drivers/seekwaveplatform/skwutil/modules.order := {   echo /home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/drivers/seekwaveplatform/skwutil/skw_bootcoms.ko; :; } > /home/zhugeyifan/work/RK3576/release/external/wifi_driver/ea6621q/drivers/seekwaveplatform/skwutil/modules.order
